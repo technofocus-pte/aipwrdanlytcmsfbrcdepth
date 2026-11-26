@@ -139,7 +139,7 @@ reports.
 
 | Property | Value |
 | --- | --- |
-| Name | +++Fabric Dataengineering-DataFactory -\@lab.LabInstance.Id+++ |
+| Name | +++Fabric Dataengineering-DataFactory -@lab.LabInstance.Id+++ |
 | Advanced | Under **License mode**, select **Fabric** |
 | Default storage format | **Small dataset storage format** |
 
